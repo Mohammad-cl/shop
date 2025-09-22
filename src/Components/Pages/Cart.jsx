@@ -153,7 +153,7 @@ const Cart = () => {
                   <span>Total</span>
                   <span className="text-green-600">${total.toFixed(2)}</span>
                 </div>
-                <Button onClick={handleCheckout} className="w-full btn-primary mt-6" size="lg">
+                <Button onClick={handleCheckout} className="w-full btn-primary mt-6 bg-blue-500" size="lg">
                   Proceed to Checkout
                 </Button>
                 <Link to="/shop">

@@ -98,7 +98,8 @@ function BlueShop() {
               </a>
           </button>
           <button className="border-2 border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-white px-10 py-4 rounded-lg text-lg font-semibold transition-all duration-300 flex items-center justify-center">
-            Learn More
+              <a href="/about">            Learn More
+              </a>
           </button>
         </div>
       </div>
@@ -235,7 +236,7 @@ function BlueShop() {
               Quick Links
             </h4>
             <ul className="space-y-2 text-gray-400">
-              <li><a href="#" className="hover:text-white transition-colors flex items-center">About Us</a></li>
+              <li><a href="/about" className="hover:text-white transition-colors flex items-center">About Us</a></li>
               <li><a href="#" className="hover:text-white transition-colors flex items-center">Contact</a></li>
               <li><a href="#" className="hover:text-white transition-colors flex items-center">FAQ</a></li>
               <li><a href="#" className="hover:text-white transition-colors flex items-center">Shipping</a></li>

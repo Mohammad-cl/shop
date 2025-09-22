@@ -12,11 +12,11 @@ import ProductDetails from "./Components/Pages/ProductDetails";
 import About from "./Components/Pages/About";
 import AdminDashboard from "./Components/Pages/AdminDashboard";
 import 'material-icons/iconfont/material-icons.css';
-
 // Import your contexts
 import { AppProvider } from "./Contexts/AppContext";
 import { ThemeProvider } from "./Contexts/ThemeContext";
 import { AuthProvider, useAuth } from "./Contexts/AuthContext";
+import NotFound from "./Components/Pages/NotFoundPage";
 
 // Protected Route Component for authenticated users
 function ProtectedRoute({ children }) {
@@ -68,6 +68,8 @@ const router = createBrowserRouter([
       { path: "/shop", element: <Shop /> },
       { path: "/product/:id", element: <ProductDetails /> },
       { path: "/about", element: <About /> },
+      { path: "/*", element: <NotFound /> },
+
       
       // Public routes (redirect if authenticated)
       { 
